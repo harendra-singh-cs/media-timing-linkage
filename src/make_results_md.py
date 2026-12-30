@@ -63,4 +63,13 @@ by_precision([(v, s4[s4.condition == k]) for k, v in nm.items()], "Best match wi
 by_precision([(f"{int(k[6:-1])} s", s4[s4.condition == k]) for k in s4.condition.unique() if k.startswith("shift_")], "Best match, four moments, when all moments are shifted by a fixed time", "Shift")
 h = a[(a.windows == "half-window shift") & (a.k == 4)]
 by_precision([(o, h[h.outcome == o]) for o in ("best match", "only target left")], "Window boundaries displaced by half a window, four moments", "Outcome")
+L += ["", "## Study 3: people who speak rarely (simulated)", "", "Each participant of the 170 meetings keeps only a number of speaking turns chosen at random; the observer's moments are drawn from the target's kept speech. "
+      "Primary outcome: best match at 5 minutes with one known moment.", ""]
+z = pd.read_csv(f"{res}/study3.csv", dtype={"turns_kept": str})
+for k in (1, 4):
+    by_precision([(t, z[(z.turns_kept == t) & (z.k == k)]) for t in z.turns_kept.unique()], f"Best match, {'one known moment' if k == 1 else 'four known moments'}", "Turns kept by each participant")
+m = pd.read_csv(f"{res}/study3_speakers_in_window.csv", dtype={"turns_kept": str}).pivot(index="turns_kept", columns="speakers_in_window", values="share_of_trials_pct").loc[list(z.turns_kept.unique())]
+L += ["### Participants who speak in the observed 5-minute window, % of trials", "", "With one known moment the match is right in 1/m of the trials in which m participants speak in the window.", "",
+      "| Turns kept | " + " | ".join(str(c) for c in m.columns) + " |", "|---" * (len(m.columns) + 1) + "|"]
+L += [f"| {t} | " + " | ".join("0.0" if pd.isna(v) else f"{v:.1f}" for v in r) + " |" for t, r in zip(m.index, m.to_numpy())]
 open(out, "w").write("\n".join(L))

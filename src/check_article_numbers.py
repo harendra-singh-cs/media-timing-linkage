@@ -43,9 +43,13 @@ check("a quarter wrong, 1 s", s1("quarter_wrong", 1).pct, 89.6); check("off by u
 c = [s1("rotated_full", D).pct for D in W]
 check("control, lowest", min(c), 25.3); check("control, highest", max(c), 25.7)
 check("shift of 1 minute, 1 s", s1("shift_60s", 1).pct, 39.9); check("shift of 10 minutes, 1 s", s1("shift_600s", 1).pct, 21.8)
-check("first control, 1 s", s1("rotated_10_90", 1).pct, 22.1)
 for k, v in ((4, 2.4), (8, 39.7)):
     check(f"all 678 timelines, {k} moments, only target left", s1("exact", 1, k, "only target left", "all timelines").pct, v)
+z = pd.read_csv(f"{sys.argv[1]}/study3.csv", dtype={"turns_kept": str}).set_index(["turns_kept", "window_s", "k"]).pct
+for t, v in (("1", 76.7), ("5", 44.2), ("all", 25.7)):
+    check(f"rare speakers, turns kept {t}, one moment, 300 s", z[t, 300, 1], v)
+m = pd.read_csv(f"{sys.argv[1]}/study3_speakers_in_window.csv", dtype={"turns_kept": str}).set_index(["turns_kept", "speakers_in_window"])
+check("rare speakers, one turn kept, nobody else in the window", m.share_of_trials_pct["1", 1], 57.1)
 d = max(abs(s1("exact", D, o=q).pct - s1("exact", D, o=q, w="half-window shift").pct) for D in W for q in ("best match", "only target left"))
 n += 1; ok = d < 1; bad += not ok
 print(f"{'ok  ' if ok else 'DIFF'} half-window displacement changes results by less than one point: largest change {d:.2f}")

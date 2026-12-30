@@ -54,9 +54,9 @@ def figure1():
         dy = [(-9, -14), (-15, -11), (-20, 9), None][x]
         if dy:
             ax.annotate(f"{real[x]:.1f}", (x, real[x]), xytext=dy, textcoords="offset points", weight="bold", color=BL, ha="center", va="center")
-        ax.annotate(f"{simu[x]:.1f}", (x, simu[x]), xytext=[(15, 3), (14, 6), (13, 6), (0, 21)][x], textcoords="offset points", color=GR, ha="center", va="center")
+        ax.annotate(f"{simu[x]:.1f}", (x, simu[x]), xytext=[(15, 3), (14, 6), (13, 6), (0, 25)][x], textcoords="offset points", color=GR, ha="center", va="center")
         ax.annotate(f"{ctl[x]:.1f}", (x, ctl[x]), xytext=(0, -10), textcoords="offset points", color=GR, ha="center", va="center")
-    ax.annotate(f"{real[3]:.1f}", (3, real[3]), xytext=(0, 11), textcoords="offset points", weight="bold", color=BL, ha="center", va="center")
+    ax.annotate(f"{real[3]:.1f}", (3, real[3]), xytext=(0, 12), textcoords="offset points", weight="bold", color=BL, ha="center", va="center")
     ax.set_xlim(-.3, 3.3); ax.set_xticks(range(4), ["1 second", "10 seconds", "1 minute", "5 minutes"], color=INK)
     h = [Line2D([], [], **{k: v for k, v in st.items() if k != "zorder"}) for _, _, st in series] + [Line2D([], [], color=GR, lw=.9, ls=(0, (1.5, 1.5)))]
     f.legend(h, ["Second recording (real source), 16 meetings", "Simulated source, 170 meetings", "Control with the clock broken, 170 meetings", "Chance (25%)"],
@@ -74,7 +74,7 @@ def figure1():
         bx.annotate(name, (8, y[-1, 0]), xytext=(8, 0), textcoords="offset points", va="center", color=INK, annotation_clip=False)
         bx.annotate(f"{y[3, 0]:.1f}", (4, y[3, 0]), xytext={1: (4, -10), 10: (15, -5), 60: (0, 12), 300: (0, 8)}[D], textcoords="offset points", ha="center", va="center",
                     color=BL if D == 1 else GR, weight="bold" if D == 1 else "normal")
-    bx.set_xlim(.6, 8.3); bx.set_xticks(K, [str(k) for k in K], color=INK)
+    bx.set_xlim(.6, 8.3); bx.set_xticks(range(1, 9), [str(k) for k in range(1, 9)], color=INK)     # linear axis
     save(f, "Singh-fig1")
 
 
