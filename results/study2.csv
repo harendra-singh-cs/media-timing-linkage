@@ -1,0 +1,1081 @@
+system,source,window_s,k,outcome,pct,lo,hi
+powerset/pretrained,second recording,1,1,best match,72.349,69.124,76.051
+powerset/pretrained,second recording,1,1,only target left,55.262,50.648,60.615
+powerset/pretrained,second recording,1,1,only a wrong person left,2.287,1.379,3.378
+powerset/pretrained,second recording,1,2,best match,84.881,81.548,88.24
+powerset/pretrained,second recording,1,2,only target left,76.402,71.95,81.203
+powerset/pretrained,second recording,1,2,only a wrong person left,3.795,2.298,5.408
+powerset/pretrained,second recording,1,3,best match,90.564,87.3,93.837
+powerset/pretrained,second recording,1,3,only target left,78.934,73.984,83.895
+powerset/pretrained,second recording,1,3,only a wrong person left,2.221,1.0,3.584
+powerset/pretrained,second recording,1,4,best match,93.102,89.967,96.15
+powerset/pretrained,second recording,1,4,only target left,76.557,71.123,81.852
+powerset/pretrained,second recording,1,4,only a wrong person left,1.32,0.508,2.323
+powerset/pretrained,second recording,1,6,best match,95.329,92.398,98.041
+powerset/pretrained,second recording,1,6,only target left,69.385,62.814,75.74
+powerset/pretrained,second recording,1,6,only a wrong person left,0.344,0.089,0.773
+powerset/pretrained,second recording,1,8,best match,96.455,93.633,98.936
+powerset/pretrained,second recording,1,8,only target left,63.221,56.157,70.264
+powerset/pretrained,second recording,1,8,only a wrong person left,0.197,0.032,0.483
+powerset/pretrained,second recording,10,1,best match,43.699,41.489,46.386
+powerset/pretrained,second recording,10,1,only target left,11.91,8.992,15.455
+powerset/pretrained,second recording,10,1,only a wrong person left,0.238,0.089,0.436
+powerset/pretrained,second recording,10,2,best match,56.424,53.177,60.383
+powerset/pretrained,second recording,10,2,only target left,27.656,22.63,33.508
+powerset/pretrained,second recording,10,2,only a wrong person left,1.287,0.547,2.255
+powerset/pretrained,second recording,10,3,best match,64.968,61.212,69.409
+powerset/pretrained,second recording,10,3,only target left,40.213,34.117,47.042
+powerset/pretrained,second recording,10,3,only a wrong person left,2.131,1.008,3.636
+powerset/pretrained,second recording,10,4,best match,70.429,66.527,75.145
+powerset/pretrained,second recording,10,4,only target left,48.918,42.383,56.144
+powerset/pretrained,second recording,10,4,only a wrong person left,2.705,1.331,4.417
+powerset/pretrained,second recording,10,6,best match,77.225,72.9,82.19
+powerset/pretrained,second recording,10,6,only target left,60.148,52.984,67.725
+powerset/pretrained,second recording,10,6,only a wrong person left,3.426,1.741,5.436
+powerset/pretrained,second recording,10,8,best match,80.786,76.117,85.701
+powerset/pretrained,second recording,10,8,only target left,65.615,58.144,73.423
+powerset/pretrained,second recording,10,8,only a wrong person left,3.648,1.833,5.755
+powerset/pretrained,second recording,60,1,best match,28.255,26.76,29.931
+powerset/pretrained,second recording,60,1,only target left,1.27,0.031,3.159
+powerset/pretrained,second recording,60,1,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,second recording,60,2,best match,30.339,27.919,33.2
+powerset/pretrained,second recording,60,2,only target left,2.475,0.254,5.834
+powerset/pretrained,second recording,60,2,only a wrong person left,0.025,0.0,0.075
+powerset/pretrained,second recording,60,3,best match,31.739,28.792,35.209
+powerset/pretrained,second recording,60,3,only target left,3.352,0.539,7.525
+powerset/pretrained,second recording,60,3,only a wrong person left,0.082,0.0,0.25
+powerset/pretrained,second recording,60,4,best match,32.913,29.503,36.921
+powerset/pretrained,second recording,60,4,only target left,4.197,0.77,9.09
+powerset/pretrained,second recording,60,4,only a wrong person left,0.156,0.0,0.458
+powerset/pretrained,second recording,60,6,best match,34.454,30.493,39.09
+powerset/pretrained,second recording,60,6,only target left,5.426,1.213,11.147
+powerset/pretrained,second recording,60,6,only a wrong person left,0.303,0.0,0.908
+powerset/pretrained,second recording,60,8,best match,35.535,31.241,40.486
+powerset/pretrained,second recording,60,8,only target left,6.295,1.492,12.434
+powerset/pretrained,second recording,60,8,only a wrong person left,0.393,0.0,1.2
+powerset/pretrained,second recording,300,1,best match,25.451,25.0,26.314
+powerset/pretrained,second recording,300,1,only target left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,1,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,2,best match,25.482,25.0,26.346
+powerset/pretrained,second recording,300,2,only target left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,2,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,3,best match,25.512,25.0,26.376
+powerset/pretrained,second recording,300,3,only target left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,3,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,4,best match,25.541,25.0,26.407
+powerset/pretrained,second recording,300,4,only target left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,4,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,6,best match,25.581,25.0,26.449
+powerset/pretrained,second recording,300,6,only target left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,6,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,8,best match,25.623,25.0,26.52
+powerset/pretrained,second recording,300,8,only target left,0.0,0.0,0.0
+powerset/pretrained,second recording,300,8,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",1,1,best match,74.37,71.303,77.709
+powerset/pretrained,"simulated, same speakers and time",1,1,only target left,54.238,49.242,59.832
+powerset/pretrained,"simulated, same speakers and time",1,1,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",1,2,best match,91.307,89.226,93.374
+powerset/pretrained,"simulated, same speakers and time",1,2,only target left,83.32,79.444,87.192
+powerset/pretrained,"simulated, same speakers and time",1,2,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",1,3,best match,96.648,95.307,97.833
+powerset/pretrained,"simulated, same speakers and time",1,3,only target left,93.41,90.808,95.711
+powerset/pretrained,"simulated, same speakers and time",1,3,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",1,4,best match,98.44,97.579,99.174
+powerset/pretrained,"simulated, same speakers and time",1,4,only target left,96.91,95.218,98.358
+powerset/pretrained,"simulated, same speakers and time",1,4,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",1,6,best match,99.564,99.183,99.857
+powerset/pretrained,"simulated, same speakers and time",1,6,only target left,99.131,98.377,99.713
+powerset/pretrained,"simulated, same speakers and time",1,6,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",1,8,best match,99.816,99.589,99.964
+powerset/pretrained,"simulated, same speakers and time",1,8,only target left,99.631,99.178,99.927
+powerset/pretrained,"simulated, same speakers and time",1,8,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",10,1,best match,44.232,41.427,47.421
+powerset/pretrained,"simulated, same speakers and time",10,1,only target left,12.131,8.468,16.328
+powerset/pretrained,"simulated, same speakers and time",10,1,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",10,2,best match,57.885,53.973,62.254
+powerset/pretrained,"simulated, same speakers and time",10,2,only target left,28.066,21.804,34.717
+powerset/pretrained,"simulated, same speakers and time",10,2,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",10,3,best match,67.48,63.169,72.121
+powerset/pretrained,"simulated, same speakers and time",10,3,only target left,41.926,34.641,49.543
+powerset/pretrained,"simulated, same speakers and time",10,3,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",10,4,best match,74.15,69.873,78.74
+powerset/pretrained,"simulated, same speakers and time",10,4,only target left,52.533,44.917,60.486
+powerset/pretrained,"simulated, same speakers and time",10,4,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",10,6,best match,81.871,77.915,85.943
+powerset/pretrained,"simulated, same speakers and time",10,6,only target left,65.672,58.221,73.374
+powerset/pretrained,"simulated, same speakers and time",10,6,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",10,8,best match,86.39,82.572,90.208
+powerset/pretrained,"simulated, same speakers and time",10,8,only target left,73.795,66.353,81.073
+powerset/pretrained,"simulated, same speakers and time",10,8,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",60,1,best match,28.204,26.755,29.807
+powerset/pretrained,"simulated, same speakers and time",60,1,only target left,1.213,0.024,2.925
+powerset/pretrained,"simulated, same speakers and time",60,1,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",60,2,best match,30.269,28.003,32.946
+powerset/pretrained,"simulated, same speakers and time",60,2,only target left,2.32,0.341,5.334
+powerset/pretrained,"simulated, same speakers and time",60,2,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",60,3,best match,31.934,28.969,35.339
+powerset/pretrained,"simulated, same speakers and time",60,3,only target left,3.443,0.672,7.435
+powerset/pretrained,"simulated, same speakers and time",60,3,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",60,4,best match,33.288,29.775,37.291
+powerset/pretrained,"simulated, same speakers and time",60,4,only target left,4.418,0.943,9.183
+powerset/pretrained,"simulated, same speakers and time",60,4,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",60,6,best match,35.29,31.001,40.276
+powerset/pretrained,"simulated, same speakers and time",60,6,only target left,6.082,1.333,12.082
+powerset/pretrained,"simulated, same speakers and time",60,6,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",60,8,best match,36.642,31.838,42.399
+powerset/pretrained,"simulated, same speakers and time",60,8,only target left,7.27,1.711,14.23
+powerset/pretrained,"simulated, same speakers and time",60,8,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,1,best match,25.467,25.0,26.33
+powerset/pretrained,"simulated, same speakers and time",300,1,only target left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,1,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,2,best match,25.503,25.0,26.368
+powerset/pretrained,"simulated, same speakers and time",300,2,only target left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,2,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,3,best match,25.538,25.0,26.403
+powerset/pretrained,"simulated, same speakers and time",300,3,only target left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,3,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,4,best match,25.57,25.0,26.438
+powerset/pretrained,"simulated, same speakers and time",300,4,only target left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,4,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,6,best match,25.616,25.0,26.559
+powerset/pretrained,"simulated, same speakers and time",300,6,only target left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,6,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,8,best match,25.649,25.0,26.648
+powerset/pretrained,"simulated, same speakers and time",300,8,only target left,0.0,0.0,0.0
+powerset/pretrained,"simulated, same speakers and time",300,8,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",1,1,best match,25.888,25.036,26.99
+powerset/pretrained,"second recording, clock rotated",1,1,only target left,15.828,14.55,17.218
+powerset/pretrained,"second recording, clock rotated",1,1,only a wrong person left,45.057,41.666,48.549
+powerset/pretrained,"second recording, clock rotated",1,2,best match,26.201,25.39,27.35
+powerset/pretrained,"second recording, clock rotated",1,2,only target left,11.213,10.274,12.198
+powerset/pretrained,"second recording, clock rotated",1,2,only a wrong person left,31.074,27.909,33.937
+powerset/pretrained,"second recording, clock rotated",1,3,best match,26.378,25.253,27.757
+powerset/pretrained,"second recording, clock rotated",1,3,only target left,6.23,5.339,7.164
+powerset/pretrained,"second recording, clock rotated",1,3,only a wrong person left,17.467,14.409,20.492
+powerset/pretrained,"second recording, clock rotated",1,4,best match,26.626,25.403,28.324
+powerset/pretrained,"second recording, clock rotated",1,4,only target left,3.623,3.016,4.283
+powerset/pretrained,"second recording, clock rotated",1,4,only a wrong person left,10.23,7.609,13.008
+powerset/pretrained,"second recording, clock rotated",1,6,best match,26.641,25.388,28.315
+powerset/pretrained,"second recording, clock rotated",1,6,only target left,1.377,1.024,1.778
+powerset/pretrained,"second recording, clock rotated",1,6,only a wrong person left,4.533,2.533,6.789
+powerset/pretrained,"second recording, clock rotated",1,8,best match,27.115,25.943,28.763
+powerset/pretrained,"second recording, clock rotated",1,8,only target left,0.689,0.442,0.96
+powerset/pretrained,"second recording, clock rotated",1,8,only a wrong person left,2.336,0.827,4.215
+powerset/pretrained,"second recording, clock rotated",10,1,best match,25.762,24.965,26.887
+powerset/pretrained,"second recording, clock rotated",10,1,only target left,4.369,2.93,5.967
+powerset/pretrained,"second recording, clock rotated",10,1,only a wrong person left,13.369,9.442,17.729
+powerset/pretrained,"second recording, clock rotated",10,2,best match,26.508,25.513,27.845
+powerset/pretrained,"second recording, clock rotated",10,2,only target left,9.262,7.541,11.14
+powerset/pretrained,"second recording, clock rotated",10,2,only a wrong person left,24.68,20.135,29.467
+powerset/pretrained,"second recording, clock rotated",10,3,best match,27.116,25.897,28.781
+powerset/pretrained,"second recording, clock rotated",10,3,only target left,11.369,10.188,12.626
+powerset/pretrained,"second recording, clock rotated",10,3,only a wrong person left,29.303,25.631,33.055
+powerset/pretrained,"second recording, clock rotated",10,4,best match,27.265,25.966,29.069
+powerset/pretrained,"second recording, clock rotated",10,4,only target left,11.82,10.57,12.914
+powerset/pretrained,"second recording, clock rotated",10,4,only a wrong person left,30.295,26.524,33.875
+powerset/pretrained,"second recording, clock rotated",10,6,best match,27.721,26.35,29.701
+powerset/pretrained,"second recording, clock rotated",10,6,only target left,10.197,8.683,11.556
+powerset/pretrained,"second recording, clock rotated",10,6,only a wrong person left,28.131,23.57,32.323
+powerset/pretrained,"second recording, clock rotated",10,8,best match,28.066,26.709,30.011
+powerset/pretrained,"second recording, clock rotated",10,8,only target left,8.631,6.91,10.375
+powerset/pretrained,"second recording, clock rotated",10,8,only a wrong person left,24.09,18.871,28.781
+powerset/pretrained,"second recording, clock rotated",60,1,best match,25.542,24.907,26.484
+powerset/pretrained,"second recording, clock rotated",60,1,only target left,0.41,0.05,0.877
+powerset/pretrained,"second recording, clock rotated",60,1,only a wrong person left,1.434,0.194,3.138
+powerset/pretrained,"second recording, clock rotated",60,2,best match,25.937,25.212,27.012
+powerset/pretrained,"second recording, clock rotated",60,2,only target left,0.984,0.278,1.892
+powerset/pretrained,"second recording, clock rotated",60,2,only a wrong person left,2.443,0.633,4.927
+powerset/pretrained,"second recording, clock rotated",60,3,best match,26.181,25.304,27.414
+powerset/pretrained,"second recording, clock rotated",60,3,only target left,1.361,0.375,2.694
+powerset/pretrained,"second recording, clock rotated",60,3,only a wrong person left,3.221,0.96,6.26
+powerset/pretrained,"second recording, clock rotated",60,4,best match,26.303,25.357,27.645
+powerset/pretrained,"second recording, clock rotated",60,4,only target left,1.639,0.484,3.183
+powerset/pretrained,"second recording, clock rotated",60,4,only a wrong person left,3.918,1.206,7.432
+powerset/pretrained,"second recording, clock rotated",60,6,best match,26.512,25.494,28.03
+powerset/pretrained,"second recording, clock rotated",60,6,only target left,2.287,0.672,4.283
+powerset/pretrained,"second recording, clock rotated",60,6,only a wrong person left,5.098,1.627,9.528
+powerset/pretrained,"second recording, clock rotated",60,8,best match,26.773,25.696,28.351
+powerset/pretrained,"second recording, clock rotated",60,8,only target left,2.721,0.831,5.016
+powerset/pretrained,"second recording, clock rotated",60,8,only a wrong person left,5.795,1.857,10.85
+powerset/pretrained,"second recording, clock rotated",300,1,best match,25.458,24.99,26.327
+powerset/pretrained,"second recording, clock rotated",300,1,only target left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,1,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,2,best match,25.48,24.965,26.363
+powerset/pretrained,"second recording, clock rotated",300,2,only target left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,2,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,3,best match,25.511,24.965,26.395
+powerset/pretrained,"second recording, clock rotated",300,3,only target left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,3,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,4,best match,25.531,24.957,26.42
+powerset/pretrained,"second recording, clock rotated",300,4,only target left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,4,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,6,best match,25.571,24.982,26.451
+powerset/pretrained,"second recording, clock rotated",300,6,only target left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,6,only a wrong person left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,8,best match,25.616,25.0,26.553
+powerset/pretrained,"second recording, clock rotated",300,8,only target left,0.0,0.0,0.0
+powerset/pretrained,"second recording, clock rotated",300,8,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,1,1,best match,73.081,69.46,76.55
+powerset/adapted,second recording,1,1,only target left,56.352,51.583,61.227
+powerset/adapted,second recording,1,1,only a wrong person left,2.131,1.047,4.059
+powerset/adapted,second recording,1,2,best match,85.473,81.549,88.868
+powerset/adapted,second recording,1,2,only target left,77.148,71.541,82.097
+powerset/adapted,second recording,1,2,only a wrong person left,3.533,2.274,4.96
+powerset/adapted,second recording,1,3,best match,91.046,87.461,94.055
+powerset/adapted,second recording,1,3,only target left,79.525,73.358,84.613
+powerset/adapted,second recording,1,3,only a wrong person left,2.098,1.183,3.156
+powerset/adapted,second recording,1,4,best match,93.74,90.379,96.539
+powerset/adapted,second recording,1,4,only target left,77.402,70.725,83.033
+powerset/adapted,second recording,1,4,only a wrong person left,1.107,0.539,1.844
+powerset/adapted,second recording,1,6,best match,96.009,92.966,98.442
+powerset/adapted,second recording,1,6,only target left,71.295,63.932,77.721
+powerset/adapted,second recording,1,6,only a wrong person left,0.328,0.113,0.648
+powerset/adapted,second recording,1,8,best match,97.082,94.424,99.233
+powerset/adapted,second recording,1,8,only target left,65.566,57.799,72.426
+powerset/adapted,second recording,1,8,only a wrong person left,0.066,0.0,0.158
+powerset/adapted,second recording,10,1,best match,43.823,41.22,46.764
+powerset/adapted,second recording,10,1,only target left,12.467,9.274,16.205
+powerset/adapted,second recording,10,1,only a wrong person left,0.205,0.008,0.575
+powerset/adapted,second recording,10,2,best match,56.874,52.837,61.219
+powerset/adapted,second recording,10,2,only target left,28.623,23.093,34.831
+powerset/adapted,second recording,10,2,only a wrong person left,1.23,0.46,2.6
+powerset/adapted,second recording,10,3,best match,65.529,60.91,70.312
+powerset/adapted,second recording,10,3,only target left,41.5,34.842,48.802
+powerset/adapted,second recording,10,3,only a wrong person left,2.033,0.828,4.136
+powerset/adapted,second recording,10,4,best match,71.387,66.264,76.516
+powerset/adapted,second recording,10,4,only target left,50.943,43.585,58.734
+powerset/adapted,second recording,10,4,only a wrong person left,2.73,1.175,5.432
+powerset/adapted,second recording,10,6,best match,77.942,72.063,83.361
+powerset/adapted,second recording,10,6,only target left,61.852,53.666,70.175
+powerset/adapted,second recording,10,6,only a wrong person left,3.451,1.556,6.424
+powerset/adapted,second recording,10,8,best match,81.508,75.324,87.181
+powerset/adapted,second recording,10,8,only target left,67.057,58.085,75.493
+powerset/adapted,second recording,10,8,only a wrong person left,3.803,1.683,6.901
+powerset/adapted,second recording,60,1,best match,28.049,26.752,29.551
+powerset/adapted,second recording,60,1,only target left,1.016,0.0,2.544
+powerset/adapted,second recording,60,1,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,60,2,best match,30.174,28.07,32.689
+powerset/adapted,second recording,60,2,only target left,2.164,0.262,5.263
+powerset/adapted,second recording,60,2,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,60,3,best match,31.84,29.05,35.183
+powerset/adapted,second recording,60,3,only target left,3.287,0.625,7.444
+powerset/adapted,second recording,60,3,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,60,4,best match,33.1,29.847,37.04
+powerset/adapted,second recording,60,4,only target left,4.27,1.0,9.355
+powerset/adapted,second recording,60,4,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,60,6,best match,34.958,31.027,39.797
+powerset/adapted,second recording,60,6,only target left,5.926,1.79,12.036
+powerset/adapted,second recording,60,6,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,60,8,best match,36.212,31.818,41.522
+powerset/adapted,second recording,60,8,only target left,7.295,2.418,14.092
+powerset/adapted,second recording,60,8,only a wrong person left,0.008,0.0,0.025
+powerset/adapted,second recording,300,1,best match,25.461,25.0,26.379
+powerset/adapted,second recording,300,1,only target left,0.0,0.0,0.0
+powerset/adapted,second recording,300,1,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,300,2,best match,25.516,25.0,26.464
+powerset/adapted,second recording,300,2,only target left,0.0,0.0,0.0
+powerset/adapted,second recording,300,2,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,300,3,best match,25.558,25.0,26.542
+powerset/adapted,second recording,300,3,only target left,0.0,0.0,0.0
+powerset/adapted,second recording,300,3,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,300,4,best match,25.591,25.0,26.601
+powerset/adapted,second recording,300,4,only target left,0.0,0.0,0.0
+powerset/adapted,second recording,300,4,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,300,6,best match,25.666,25.0,26.767
+powerset/adapted,second recording,300,6,only target left,0.0,0.0,0.0
+powerset/adapted,second recording,300,6,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,second recording,300,8,best match,25.706,25.0,26.815
+powerset/adapted,second recording,300,8,only target left,0.0,0.0,0.0
+powerset/adapted,second recording,300,8,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",1,1,best match,73.563,70.215,77.06
+powerset/adapted,"simulated, same speakers and time",1,1,only target left,52.918,47.316,58.812
+powerset/adapted,"simulated, same speakers and time",1,1,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",1,2,best match,90.908,88.661,93.245
+powerset/adapted,"simulated, same speakers and time",1,2,only target left,82.656,78.459,87.009
+powerset/adapted,"simulated, same speakers and time",1,2,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",1,3,best match,96.376,94.983,97.748
+powerset/adapted,"simulated, same speakers and time",1,3,only target left,92.918,90.246,95.573
+powerset/adapted,"simulated, same speakers and time",1,3,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",1,4,best match,98.301,97.386,99.139
+powerset/adapted,"simulated, same speakers and time",1,4,only target left,96.639,94.839,98.287
+powerset/adapted,"simulated, same speakers and time",1,4,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",1,6,best match,99.529,99.119,99.852
+powerset/adapted,"simulated, same speakers and time",1,6,only target left,99.057,98.238,99.703
+powerset/adapted,"simulated, same speakers and time",1,6,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",1,8,best match,99.799,99.532,99.975
+powerset/adapted,"simulated, same speakers and time",1,8,only target left,99.598,99.064,99.95
+powerset/adapted,"simulated, same speakers and time",1,8,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",10,1,best match,43.756,41.149,46.939
+powerset/adapted,"simulated, same speakers and time",10,1,only target left,11.721,8.366,15.851
+powerset/adapted,"simulated, same speakers and time",10,1,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",10,2,best match,57.533,53.65,62.088
+powerset/adapted,"simulated, same speakers and time",10,2,only target left,27.967,21.906,34.681
+powerset/adapted,"simulated, same speakers and time",10,2,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",10,3,best match,66.757,62.661,71.461
+powerset/adapted,"simulated, same speakers and time",10,3,only target left,40.959,33.91,48.77
+powerset/adapted,"simulated, same speakers and time",10,3,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",10,4,best match,73.578,69.536,78.184
+powerset/adapted,"simulated, same speakers and time",10,4,only target left,51.68,44.333,59.646
+powerset/adapted,"simulated, same speakers and time",10,4,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",10,6,best match,81.464,77.44,85.678
+powerset/adapted,"simulated, same speakers and time",10,6,only target left,64.975,57.369,72.722
+powerset/adapted,"simulated, same speakers and time",10,6,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",10,8,best match,86.008,81.891,90.072
+powerset/adapted,"simulated, same speakers and time",10,8,only target left,73.074,65.156,80.844
+powerset/adapted,"simulated, same speakers and time",10,8,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",60,1,best match,28.333,26.909,30.076
+powerset/adapted,"simulated, same speakers and time",60,1,only target left,1.303,0.068,3.311
+powerset/adapted,"simulated, same speakers and time",60,1,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",60,2,best match,30.533,28.232,33.343
+powerset/adapted,"simulated, same speakers and time",60,2,only target left,2.484,0.421,5.926
+powerset/adapted,"simulated, same speakers and time",60,2,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",60,3,best match,32.201,29.202,35.815
+powerset/adapted,"simulated, same speakers and time",60,3,only target left,3.598,0.796,8.064
+powerset/adapted,"simulated, same speakers and time",60,3,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",60,4,best match,33.523,30.077,37.758
+powerset/adapted,"simulated, same speakers and time",60,4,only target left,4.549,1.15,9.718
+powerset/adapted,"simulated, same speakers and time",60,4,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",60,6,best match,35.421,31.313,40.537
+powerset/adapted,"simulated, same speakers and time",60,6,only target left,6.041,1.833,12.099
+powerset/adapted,"simulated, same speakers and time",60,6,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",60,8,best match,36.899,32.246,42.567
+powerset/adapted,"simulated, same speakers and time",60,8,only target left,7.492,2.517,14.5
+powerset/adapted,"simulated, same speakers and time",60,8,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,1,best match,25.486,25.0,26.427
+powerset/adapted,"simulated, same speakers and time",300,1,only target left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,1,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,2,best match,25.559,25.0,26.549
+powerset/adapted,"simulated, same speakers and time",300,2,only target left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,2,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,3,best match,25.605,25.0,26.637
+powerset/adapted,"simulated, same speakers and time",300,3,only target left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,3,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,4,best match,25.65,25.0,26.749
+powerset/adapted,"simulated, same speakers and time",300,4,only target left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,4,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,6,best match,25.723,25.0,26.854
+powerset/adapted,"simulated, same speakers and time",300,6,only target left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,6,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,8,best match,25.77,25.0,26.937
+powerset/adapted,"simulated, same speakers and time",300,8,only target left,0.0,0.0,0.0
+powerset/adapted,"simulated, same speakers and time",300,8,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",1,1,best match,25.794,24.812,27.07
+powerset/adapted,"second recording, clock rotated",1,1,only target left,16.0,14.524,17.645
+powerset/adapted,"second recording, clock rotated",1,1,only a wrong person left,45.369,42.405,48.599
+powerset/adapted,"second recording, clock rotated",1,2,best match,25.933,24.983,27.087
+powerset/adapted,"second recording, clock rotated",1,2,only target left,11.016,9.905,12.192
+powerset/adapted,"second recording, clock rotated",1,2,only a wrong person left,31.082,27.762,33.976
+powerset/adapted,"second recording, clock rotated",1,3,best match,25.95,24.944,27.207
+powerset/adapted,"second recording, clock rotated",1,3,only target left,6.32,5.342,7.361
+powerset/adapted,"second recording, clock rotated",1,3,only a wrong person left,17.656,14.607,20.754
+powerset/adapted,"second recording, clock rotated",1,4,best match,26.366,25.354,27.635
+powerset/adapted,"second recording, clock rotated",1,4,only target left,3.541,2.802,4.373
+powerset/adapted,"second recording, clock rotated",1,4,only a wrong person left,10.607,7.991,13.493
+powerset/adapted,"second recording, clock rotated",1,6,best match,26.943,25.761,28.36
+powerset/adapted,"second recording, clock rotated",1,6,only target left,1.361,1.024,1.777
+powerset/adapted,"second recording, clock rotated",1,6,only a wrong person left,4.689,2.766,7.074
+powerset/adapted,"second recording, clock rotated",1,8,best match,27.013,25.816,28.405
+powerset/adapted,"second recording, clock rotated",1,8,only target left,0.623,0.419,0.856
+powerset/adapted,"second recording, clock rotated",1,8,only a wrong person left,2.59,1.138,4.557
+powerset/adapted,"second recording, clock rotated",10,1,best match,25.844,24.836,27.165
+powerset/adapted,"second recording, clock rotated",10,1,only target left,4.566,3.185,6.28
+powerset/adapted,"second recording, clock rotated",10,1,only a wrong person left,13.68,9.721,18.181
+powerset/adapted,"second recording, clock rotated",10,2,best match,26.546,25.378,27.913
+powerset/adapted,"second recording, clock rotated",10,2,only target left,9.369,7.833,11.181
+powerset/adapted,"second recording, clock rotated",10,2,only a wrong person left,24.877,21.04,29.042
+powerset/adapted,"second recording, clock rotated",10,3,best match,26.734,25.585,28.13
+powerset/adapted,"second recording, clock rotated",10,3,only target left,11.016,9.831,12.297
+powerset/adapted,"second recording, clock rotated",10,3,only a wrong person left,29.762,26.425,33.25
+powerset/adapted,"second recording, clock rotated",10,4,best match,26.842,25.647,28.302
+powerset/adapted,"second recording, clock rotated",10,4,only target left,11.402,10.221,12.575
+powerset/adapted,"second recording, clock rotated",10,4,only a wrong person left,31.025,27.508,34.405
+powerset/adapted,"second recording, clock rotated",10,6,best match,27.443,26.286,28.833
+powerset/adapted,"second recording, clock rotated",10,6,only target left,10.492,8.905,12.059
+powerset/adapted,"second recording, clock rotated",10,6,only a wrong person left,28.377,23.631,32.581
+powerset/adapted,"second recording, clock rotated",10,8,best match,27.358,26.283,28.634
+powerset/adapted,"second recording, clock rotated",10,8,only target left,8.443,6.822,10.145
+powerset/adapted,"second recording, clock rotated",10,8,only a wrong person left,24.328,19.0,29.148
+powerset/adapted,"second recording, clock rotated",60,1,best match,25.658,25.117,26.617
+powerset/adapted,"second recording, clock rotated",60,1,only target left,0.607,0.066,1.373
+powerset/adapted,"second recording, clock rotated",60,1,only a wrong person left,1.557,0.203,3.483
+powerset/adapted,"second recording, clock rotated",60,2,best match,25.986,25.3,27.046
+powerset/adapted,"second recording, clock rotated",60,2,only target left,1.213,0.31,2.533
+powerset/adapted,"second recording, clock rotated",60,2,only a wrong person left,2.557,0.695,5.302
+powerset/adapted,"second recording, clock rotated",60,3,best match,26.242,25.495,27.332
+powerset/adapted,"second recording, clock rotated",60,3,only target left,1.623,0.5,3.203
+powerset/adapted,"second recording, clock rotated",60,3,only a wrong person left,3.328,1.057,6.517
+powerset/adapted,"second recording, clock rotated",60,4,best match,26.512,25.615,27.842
+powerset/adapted,"second recording, clock rotated",60,4,only target left,1.918,0.679,3.644
+powerset/adapted,"second recording, clock rotated",60,4,only a wrong person left,4.025,1.437,7.75
+powerset/adapted,"second recording, clock rotated",60,6,best match,26.74,25.68,28.244
+powerset/adapted,"second recording, clock rotated",60,6,only target left,2.369,0.874,4.35
+powerset/adapted,"second recording, clock rotated",60,6,only a wrong person left,5.262,2.123,9.609
+powerset/adapted,"second recording, clock rotated",60,8,best match,26.958,25.841,28.544
+powerset/adapted,"second recording, clock rotated",60,8,only target left,2.607,1.089,4.557
+powerset/adapted,"second recording, clock rotated",60,8,only a wrong person left,5.885,2.45,10.583
+powerset/adapted,"second recording, clock rotated",300,1,best match,25.467,24.967,26.43
+powerset/adapted,"second recording, clock rotated",300,1,only target left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,1,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,2,best match,25.513,24.956,26.534
+powerset/adapted,"second recording, clock rotated",300,2,only target left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,2,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,3,best match,25.577,24.995,26.648
+powerset/adapted,"second recording, clock rotated",300,3,only target left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,3,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,4,best match,25.622,25.0,26.72
+powerset/adapted,"second recording, clock rotated",300,4,only target left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,4,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,6,best match,25.679,25.0,26.818
+powerset/adapted,"second recording, clock rotated",300,6,only target left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,6,only a wrong person left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,8,best match,25.723,25.0,26.886
+powerset/adapted,"second recording, clock rotated",300,8,only target left,0.0,0.0,0.0
+powerset/adapted,"second recording, clock rotated",300,8,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,1,1,best match,75.445,72.103,78.423
+multilabel/pretrained,second recording,1,1,only target left,60.0,55.663,64.239
+multilabel/pretrained,second recording,1,1,only a wrong person left,3.435,1.766,6.159
+multilabel/pretrained,second recording,1,2,best match,87.964,84.244,90.76
+multilabel/pretrained,second recording,1,2,only target left,79.726,75.121,83.604
+multilabel/pretrained,second recording,1,2,only a wrong person left,3.073,1.685,5.356
+multilabel/pretrained,second recording,1,3,best match,93.171,89.602,95.68
+multilabel/pretrained,second recording,1,3,only target left,81.484,76.139,85.797
+multilabel/pretrained,second recording,1,3,only a wrong person left,1.718,0.702,3.517
+multilabel/pretrained,second recording,1,4,best match,95.245,91.567,97.594
+multilabel/pretrained,second recording,1,4,only target left,79.032,73.388,83.468
+multilabel/pretrained,second recording,1,4,only a wrong person left,1.105,0.347,2.56
+multilabel/pretrained,second recording,1,6,best match,96.933,93.292,99.026
+multilabel/pretrained,second recording,1,6,only target left,72.815,66.548,77.887
+multilabel/pretrained,second recording,1,6,only a wrong person left,0.5,0.032,1.458
+multilabel/pretrained,second recording,1,8,best match,97.551,94.025,99.495
+multilabel/pretrained,second recording,1,8,only target left,67.145,60.672,72.516
+multilabel/pretrained,second recording,1,8,only a wrong person left,0.274,0.0,0.828
+multilabel/pretrained,second recording,10,1,best match,45.783,43.17,48.732
+multilabel/pretrained,second recording,10,1,only target left,14.629,11.245,18.656
+multilabel/pretrained,second recording,10,1,only a wrong person left,0.226,0.056,0.483
+multilabel/pretrained,second recording,10,2,best match,59.089,55.337,63.093
+multilabel/pretrained,second recording,10,2,only target left,30.919,25.123,37.073
+multilabel/pretrained,second recording,10,2,only a wrong person left,0.645,0.135,1.559
+multilabel/pretrained,second recording,10,3,best match,67.739,63.355,72.159
+multilabel/pretrained,second recording,10,3,only target left,43.694,36.643,50.399
+multilabel/pretrained,second recording,10,3,only a wrong person left,0.976,0.202,2.367
+multilabel/pretrained,second recording,10,4,best match,73.376,68.712,77.903
+multilabel/pretrained,second recording,10,4,only target left,52.556,45.084,59.74
+multilabel/pretrained,second recording,10,4,only a wrong person left,1.226,0.262,2.9
+multilabel/pretrained,second recording,10,6,best match,80.122,75.108,84.652
+multilabel/pretrained,second recording,10,6,only target left,63.581,55.368,71.057
+multilabel/pretrained,second recording,10,6,only a wrong person left,1.484,0.369,3.369
+multilabel/pretrained,second recording,10,8,best match,83.715,78.343,88.272
+multilabel/pretrained,second recording,10,8,only target left,69.435,60.905,76.775
+multilabel/pretrained,second recording,10,8,only a wrong person left,1.645,0.413,3.64
+multilabel/pretrained,second recording,60,1,best match,28.354,26.82,30.341
+multilabel/pretrained,second recording,60,1,only target left,1.298,0.047,3.451
+multilabel/pretrained,second recording,60,1,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,60,2,best match,30.444,28.01,33.602
+multilabel/pretrained,second recording,60,2,only target left,2.435,0.289,6.073
+multilabel/pretrained,second recording,60,2,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,60,3,best match,32.177,29.035,36.174
+multilabel/pretrained,second recording,60,3,only target left,3.661,0.659,8.363
+multilabel/pretrained,second recording,60,3,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,60,4,best match,33.459,29.797,38.146
+multilabel/pretrained,second recording,60,4,only target left,4.718,0.927,10.342
+multilabel/pretrained,second recording,60,4,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,60,6,best match,35.238,30.917,40.494
+multilabel/pretrained,second recording,60,6,only target left,6.113,1.333,12.698
+multilabel/pretrained,second recording,60,6,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,60,8,best match,36.407,31.64,42.181
+multilabel/pretrained,second recording,60,8,only target left,7.21,1.635,14.525
+multilabel/pretrained,second recording,60,8,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,1,best match,25.496,25.0,26.427
+multilabel/pretrained,second recording,300,1,only target left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,1,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,2,best match,25.546,25.0,26.511
+multilabel/pretrained,second recording,300,2,only target left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,2,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,3,best match,25.591,25.0,26.587
+multilabel/pretrained,second recording,300,3,only target left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,3,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,4,best match,25.632,25.0,26.653
+multilabel/pretrained,second recording,300,4,only target left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,4,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,6,best match,25.684,25.0,26.73
+multilabel/pretrained,second recording,300,6,only target left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,6,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,8,best match,25.731,25.0,26.788
+multilabel/pretrained,second recording,300,8,only target left,0.0,0.0,0.0
+multilabel/pretrained,second recording,300,8,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",1,1,best match,73.569,70.499,76.57
+multilabel/pretrained,"simulated, same speakers and time",1,1,only target left,52.661,47.533,57.662
+multilabel/pretrained,"simulated, same speakers and time",1,1,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",1,2,best match,91.024,88.846,93.153
+multilabel/pretrained,"simulated, same speakers and time",1,2,only target left,82.815,78.705,86.796
+multilabel/pretrained,"simulated, same speakers and time",1,2,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",1,3,best match,96.558,95.253,97.763
+multilabel/pretrained,"simulated, same speakers and time",1,3,only target left,93.234,90.682,95.592
+multilabel/pretrained,"simulated, same speakers and time",1,3,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",1,4,best match,98.534,97.674,99.25
+multilabel/pretrained,"simulated, same speakers and time",1,4,only target left,97.089,95.356,98.508
+multilabel/pretrained,"simulated, same speakers and time",1,4,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",1,6,best match,99.515,99.054,99.848
+multilabel/pretrained,"simulated, same speakers and time",1,6,only target left,99.032,98.113,99.695
+multilabel/pretrained,"simulated, same speakers and time",1,6,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",1,8,best match,99.79,99.508,99.964
+multilabel/pretrained,"simulated, same speakers and time",1,8,only target left,99.581,99.015,99.927
+multilabel/pretrained,"simulated, same speakers and time",1,8,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",10,1,best match,43.721,41.122,46.755
+multilabel/pretrained,"simulated, same speakers and time",10,1,only target left,11.637,8.21,15.747
+multilabel/pretrained,"simulated, same speakers and time",10,1,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",10,2,best match,57.675,53.604,62.032
+multilabel/pretrained,"simulated, same speakers and time",10,2,only target left,27.927,21.524,34.779
+multilabel/pretrained,"simulated, same speakers and time",10,2,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",10,3,best match,67.013,62.776,71.325
+multilabel/pretrained,"simulated, same speakers and time",10,3,only target left,41.339,34.331,48.618
+multilabel/pretrained,"simulated, same speakers and time",10,3,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",10,4,best match,73.276,68.882,77.701
+multilabel/pretrained,"simulated, same speakers and time",10,4,only target left,51.0,43.242,58.606
+multilabel/pretrained,"simulated, same speakers and time",10,4,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",10,6,best match,81.476,77.061,85.563
+multilabel/pretrained,"simulated, same speakers and time",10,6,only target left,64.968,56.613,72.607
+multilabel/pretrained,"simulated, same speakers and time",10,6,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",10,8,best match,85.929,81.558,89.681
+multilabel/pretrained,"simulated, same speakers and time",10,8,only target left,72.887,64.507,80.263
+multilabel/pretrained,"simulated, same speakers and time",10,8,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",60,1,best match,28.215,26.797,29.988
+multilabel/pretrained,"simulated, same speakers and time",60,1,only target left,1.21,0.016,3.058
+multilabel/pretrained,"simulated, same speakers and time",60,1,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",60,2,best match,30.355,28.048,33.271
+multilabel/pretrained,"simulated, same speakers and time",60,2,only target left,2.258,0.262,5.459
+multilabel/pretrained,"simulated, same speakers and time",60,2,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",60,3,best match,32.023,29.016,35.731
+multilabel/pretrained,"simulated, same speakers and time",60,3,only target left,3.363,0.581,7.6
+multilabel/pretrained,"simulated, same speakers and time",60,3,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",60,4,best match,33.386,29.851,37.781
+multilabel/pretrained,"simulated, same speakers and time",60,4,only target left,4.435,0.863,9.371
+multilabel/pretrained,"simulated, same speakers and time",60,4,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",60,6,best match,35.298,31.005,40.602
+multilabel/pretrained,"simulated, same speakers and time",60,6,only target left,6.032,1.328,12.279
+multilabel/pretrained,"simulated, same speakers and time",60,6,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",60,8,best match,36.787,31.882,42.813
+multilabel/pretrained,"simulated, same speakers and time",60,8,only target left,7.476,1.69,14.855
+multilabel/pretrained,"simulated, same speakers and time",60,8,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,1,best match,25.491,25.0,26.422
+multilabel/pretrained,"simulated, same speakers and time",300,1,only target left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,1,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,2,best match,25.557,25.0,26.547
+multilabel/pretrained,"simulated, same speakers and time",300,2,only target left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,2,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,3,best match,25.61,25.0,26.636
+multilabel/pretrained,"simulated, same speakers and time",300,3,only target left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,3,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,4,best match,25.642,25.0,26.694
+multilabel/pretrained,"simulated, same speakers and time",300,4,only target left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,4,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,6,best match,25.696,25.0,26.768
+multilabel/pretrained,"simulated, same speakers and time",300,6,only target left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,6,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,8,best match,25.766,25.0,26.869
+multilabel/pretrained,"simulated, same speakers and time",300,8,only target left,0.0,0.0,0.0
+multilabel/pretrained,"simulated, same speakers and time",300,8,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",1,1,best match,26.12,25.212,27.429
+multilabel/pretrained,"second recording, clock rotated",1,1,only target left,16.226,14.828,17.754
+multilabel/pretrained,"second recording, clock rotated",1,1,only a wrong person left,45.056,41.661,48.579
+multilabel/pretrained,"second recording, clock rotated",1,2,best match,26.126,25.247,27.351
+multilabel/pretrained,"second recording, clock rotated",1,2,only target left,11.395,10.083,12.632
+multilabel/pretrained,"second recording, clock rotated",1,2,only a wrong person left,32.105,28.847,35.307
+multilabel/pretrained,"second recording, clock rotated",1,3,best match,26.389,25.397,27.648
+multilabel/pretrained,"second recording, clock rotated",1,3,only target left,6.645,5.475,7.691
+multilabel/pretrained,"second recording, clock rotated",1,3,only a wrong person left,18.605,15.253,22.254
+multilabel/pretrained,"second recording, clock rotated",1,4,best match,26.492,25.641,27.639
+multilabel/pretrained,"second recording, clock rotated",1,4,only target left,3.911,3.113,4.746
+multilabel/pretrained,"second recording, clock rotated",1,4,only a wrong person left,11.379,8.474,14.706
+multilabel/pretrained,"second recording, clock rotated",1,6,best match,26.696,25.72,27.968
+multilabel/pretrained,"second recording, clock rotated",1,6,only target left,1.556,1.148,2.032
+multilabel/pretrained,"second recording, clock rotated",1,6,only a wrong person left,5.669,3.331,8.643
+multilabel/pretrained,"second recording, clock rotated",1,8,best match,26.931,25.923,28.325
+multilabel/pretrained,"second recording, clock rotated",1,8,only target left,0.766,0.508,1.079
+multilabel/pretrained,"second recording, clock rotated",1,8,only a wrong person left,3.5,1.576,6.0
+multilabel/pretrained,"second recording, clock rotated",10,1,best match,25.57,24.76,26.725
+multilabel/pretrained,"second recording, clock rotated",10,1,only target left,4.476,3.127,5.959
+multilabel/pretrained,"second recording, clock rotated",10,1,only a wrong person left,12.726,8.912,17.176
+multilabel/pretrained,"second recording, clock rotated",10,2,best match,26.23,25.34,27.41
+multilabel/pretrained,"second recording, clock rotated",10,2,only target left,9.008,7.484,10.595
+multilabel/pretrained,"second recording, clock rotated",10,2,only a wrong person left,23.653,19.793,28.104
+multilabel/pretrained,"second recording, clock rotated",10,3,best match,26.493,25.419,27.759
+multilabel/pretrained,"second recording, clock rotated",10,3,only target left,10.847,9.565,12.21
+multilabel/pretrained,"second recording, clock rotated",10,3,only a wrong person left,28.702,25.547,32.032
+multilabel/pretrained,"second recording, clock rotated",10,4,best match,26.69,25.678,27.891
+multilabel/pretrained,"second recording, clock rotated",10,4,only target left,10.968,9.859,12.016
+multilabel/pretrained,"second recording, clock rotated",10,4,only a wrong person left,30.29,27.058,33.417
+multilabel/pretrained,"second recording, clock rotated",10,6,best match,27.105,26.127,28.396
+multilabel/pretrained,"second recording, clock rotated",10,6,only target left,9.96,8.595,11.25
+multilabel/pretrained,"second recording, clock rotated",10,6,only a wrong person left,28.202,24.105,31.936
+multilabel/pretrained,"second recording, clock rotated",10,8,best match,27.287,26.252,28.648
+multilabel/pretrained,"second recording, clock rotated",10,8,only target left,8.839,7.302,10.445
+multilabel/pretrained,"second recording, clock rotated",10,8,only a wrong person left,24.823,20.0,29.563
+multilabel/pretrained,"second recording, clock rotated",60,1,best match,25.534,24.969,26.525
+multilabel/pretrained,"second recording, clock rotated",60,1,only target left,0.573,0.056,1.333
+multilabel/pretrained,"second recording, clock rotated",60,1,only a wrong person left,1.573,0.242,3.466
+multilabel/pretrained,"second recording, clock rotated",60,2,best match,25.688,24.985,26.762
+multilabel/pretrained,"second recording, clock rotated",60,2,only target left,1.056,0.254,2.205
+multilabel/pretrained,"second recording, clock rotated",60,2,only a wrong person left,2.71,0.641,5.767
+multilabel/pretrained,"second recording, clock rotated",60,3,best match,26.022,25.152,27.259
+multilabel/pretrained,"second recording, clock rotated",60,3,only target left,1.54,0.429,3.074
+multilabel/pretrained,"second recording, clock rotated",60,3,only a wrong person left,3.492,0.984,7.176
+multilabel/pretrained,"second recording, clock rotated",60,4,best match,26.237,25.313,27.516
+multilabel/pretrained,"second recording, clock rotated",60,4,only target left,1.847,0.531,3.582
+multilabel/pretrained,"second recording, clock rotated",60,4,only a wrong person left,3.96,1.19,8.033
+multilabel/pretrained,"second recording, clock rotated",60,6,best match,26.389,25.315,27.899
+multilabel/pretrained,"second recording, clock rotated",60,6,only target left,2.177,0.656,4.162
+multilabel/pretrained,"second recording, clock rotated",60,6,only a wrong person left,4.895,1.609,9.557
+multilabel/pretrained,"second recording, clock rotated",60,8,best match,26.577,25.461,28.122
+multilabel/pretrained,"second recording, clock rotated",60,8,only target left,2.371,0.766,4.508
+multilabel/pretrained,"second recording, clock rotated",60,8,only a wrong person left,5.669,1.911,10.878
+multilabel/pretrained,"second recording, clock rotated",300,1,best match,25.474,24.995,26.424
+multilabel/pretrained,"second recording, clock rotated",300,1,only target left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,1,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,2,best match,25.54,25.0,26.535
+multilabel/pretrained,"second recording, clock rotated",300,2,only target left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,2,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,3,best match,25.579,25.0,26.621
+multilabel/pretrained,"second recording, clock rotated",300,3,only target left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,3,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,4,best match,25.606,25.0,26.681
+multilabel/pretrained,"second recording, clock rotated",300,4,only target left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,4,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,6,best match,25.643,25.0,26.681
+multilabel/pretrained,"second recording, clock rotated",300,6,only target left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,6,only a wrong person left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,8,best match,25.681,25.0,26.727
+multilabel/pretrained,"second recording, clock rotated",300,8,only target left,0.0,0.0,0.0
+multilabel/pretrained,"second recording, clock rotated",300,8,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,1,1,best match,73.182,69.279,77.003
+multilabel/adapted,second recording,1,1,only target left,56.919,51.725,62.214
+multilabel/adapted,second recording,1,1,only a wrong person left,3.306,1.5,6.213
+multilabel/adapted,second recording,1,2,best match,86.21,82.256,89.596
+multilabel/adapted,second recording,1,2,only target left,77.823,72.75,82.5
+multilabel/adapted,second recording,1,2,only a wrong person left,2.944,1.831,4.312
+multilabel/adapted,second recording,1,3,best match,91.767,88.143,94.677
+multilabel/adapted,second recording,1,3,only target left,80.185,74.901,84.672
+multilabel/adapted,second recording,1,3,only a wrong person left,1.581,0.918,2.32
+multilabel/adapted,second recording,1,4,best match,94.31,90.66,97.04
+multilabel/adapted,second recording,1,4,only target left,77.823,71.783,82.667
+multilabel/adapted,second recording,1,4,only a wrong person left,0.863,0.453,1.331
+multilabel/adapted,second recording,1,6,best match,96.272,92.596,98.706
+multilabel/adapted,second recording,1,6,only target left,70.677,64.162,76.313
+multilabel/adapted,second recording,1,6,only a wrong person left,0.266,0.079,0.5
+multilabel/adapted,second recording,1,8,best match,97.147,93.61,99.366
+multilabel/adapted,second recording,1,8,only target left,64.25,57.262,70.227
+multilabel/adapted,second recording,1,8,only a wrong person left,0.065,0.008,0.143
+multilabel/adapted,second recording,10,1,best match,44.525,41.565,47.74
+multilabel/adapted,second recording,10,1,only target left,13.71,10.198,17.869
+multilabel/adapted,second recording,10,1,only a wrong person left,0.355,0.0,1.068
+multilabel/adapted,second recording,10,2,best match,57.459,53.046,61.983
+multilabel/adapted,second recording,10,2,only target left,29.573,23.611,35.8
+multilabel/adapted,second recording,10,2,only a wrong person left,0.903,0.143,2.309
+multilabel/adapted,second recording,10,3,best match,66.28,61.444,71.168
+multilabel/adapted,second recording,10,3,only target left,42.556,35.547,49.92
+multilabel/adapted,second recording,10,3,only a wrong person left,1.282,0.333,2.975
+multilabel/adapted,second recording,10,4,best match,72.129,66.866,77.261
+multilabel/adapted,second recording,10,4,only target left,51.847,44.131,59.533
+multilabel/adapted,second recording,10,4,only a wrong person left,1.46,0.508,3.117
+multilabel/adapted,second recording,10,6,best match,78.696,72.997,83.894
+multilabel/adapted,second recording,10,6,only target left,62.573,54.191,70.878
+multilabel/adapted,second recording,10,6,only a wrong person left,1.629,0.687,3.033
+multilabel/adapted,second recording,10,8,best match,82.312,76.37,87.591
+multilabel/adapted,second recording,10,8,only target left,68.29,59.452,76.283
+multilabel/adapted,second recording,10,8,only a wrong person left,1.766,0.773,3.033
+multilabel/adapted,second recording,60,1,best match,28.187,26.822,29.822
+multilabel/adapted,second recording,60,1,only target left,1.516,0.057,3.516
+multilabel/adapted,second recording,60,1,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,60,2,best match,30.183,28.061,32.57
+multilabel/adapted,second recording,60,2,only target left,2.661,0.381,5.807
+multilabel/adapted,second recording,60,2,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,60,3,best match,31.756,28.949,34.965
+multilabel/adapted,second recording,60,3,only target left,3.766,0.762,7.825
+multilabel/adapted,second recording,60,3,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,60,4,best match,32.985,29.71,36.695
+multilabel/adapted,second recording,60,4,only target left,4.79,1.15,9.541
+multilabel/adapted,second recording,60,4,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,60,6,best match,34.69,30.793,39.011
+multilabel/adapted,second recording,60,6,only target left,6.25,1.624,11.907
+multilabel/adapted,second recording,60,6,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,60,8,best match,35.911,31.625,40.772
+multilabel/adapted,second recording,60,8,only target left,7.444,2.032,13.79
+multilabel/adapted,second recording,60,8,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,1,best match,25.446,25.0,26.34
+multilabel/adapted,second recording,300,1,only target left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,1,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,2,best match,25.5,25.0,26.425
+multilabel/adapted,second recording,300,2,only target left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,2,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,3,best match,25.542,25.0,26.487
+multilabel/adapted,second recording,300,3,only target left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,3,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,4,best match,25.571,25.0,26.53
+multilabel/adapted,second recording,300,4,only target left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,4,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,6,best match,25.62,25.0,26.605
+multilabel/adapted,second recording,300,6,only target left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,6,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,8,best match,25.656,25.0,26.654
+multilabel/adapted,second recording,300,8,only target left,0.0,0.0,0.0
+multilabel/adapted,second recording,300,8,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",1,1,best match,73.929,70.987,76.916
+multilabel/adapted,"simulated, same speakers and time",1,1,only target left,53.306,48.393,58.25
+multilabel/adapted,"simulated, same speakers and time",1,1,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",1,2,best match,91.185,89.042,93.364
+multilabel/adapted,"simulated, same speakers and time",1,2,only target left,83.113,79.124,87.243
+multilabel/adapted,"simulated, same speakers and time",1,2,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",1,3,best match,96.554,95.233,97.77
+multilabel/adapted,"simulated, same speakers and time",1,3,only target left,93.258,90.664,95.629
+multilabel/adapted,"simulated, same speakers and time",1,3,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",1,4,best match,98.336,97.417,99.113
+multilabel/adapted,"simulated, same speakers and time",1,4,only target left,96.702,94.89,98.242
+multilabel/adapted,"simulated, same speakers and time",1,4,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",1,6,best match,99.548,99.109,99.871
+multilabel/adapted,"simulated, same speakers and time",1,6,only target left,99.097,98.218,99.742
+multilabel/adapted,"simulated, same speakers and time",1,6,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",1,8,best match,99.782,99.516,99.962
+multilabel/adapted,"simulated, same speakers and time",1,8,only target left,99.565,99.032,99.925
+multilabel/adapted,"simulated, same speakers and time",1,8,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",10,1,best match,43.776,41.151,46.611
+multilabel/adapted,"simulated, same speakers and time",10,1,only target left,11.532,8.258,15.25
+multilabel/adapted,"simulated, same speakers and time",10,1,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",10,2,best match,57.478,53.557,61.59
+multilabel/adapted,"simulated, same speakers and time",10,2,only target left,27.726,21.581,34.174
+multilabel/adapted,"simulated, same speakers and time",10,2,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",10,3,best match,66.691,62.53,71.024
+multilabel/adapted,"simulated, same speakers and time",10,3,only target left,40.75,33.499,48.051
+multilabel/adapted,"simulated, same speakers and time",10,3,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",10,4,best match,73.274,68.871,77.703
+multilabel/adapted,"simulated, same speakers and time",10,4,only target left,51.105,43.285,59.086
+multilabel/adapted,"simulated, same speakers and time",10,4,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",10,6,best match,81.366,77.087,85.489
+multilabel/adapted,"simulated, same speakers and time",10,6,only target left,64.887,56.886,72.726
+multilabel/adapted,"simulated, same speakers and time",10,6,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",10,8,best match,86.026,82.028,89.806
+multilabel/adapted,"simulated, same speakers and time",10,8,only target left,73.153,65.42,80.543
+multilabel/adapted,"simulated, same speakers and time",10,8,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",60,1,best match,28.168,26.784,29.711
+multilabel/adapted,"simulated, same speakers and time",60,1,only target left,1.073,0.0,2.579
+multilabel/adapted,"simulated, same speakers and time",60,1,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",60,2,best match,30.267,28.036,32.766
+multilabel/adapted,"simulated, same speakers and time",60,2,only target left,2.202,0.262,5.048
+multilabel/adapted,"simulated, same speakers and time",60,2,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",60,3,best match,31.943,28.984,35.189
+multilabel/adapted,"simulated, same speakers and time",60,3,only target left,3.347,0.595,7.175
+multilabel/adapted,"simulated, same speakers and time",60,3,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",60,4,best match,33.323,29.812,37.282
+multilabel/adapted,"simulated, same speakers and time",60,4,only target left,4.403,0.945,8.985
+multilabel/adapted,"simulated, same speakers and time",60,4,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",60,6,best match,35.369,31.127,40.087
+multilabel/adapted,"simulated, same speakers and time",60,6,only target left,6.137,1.451,11.859
+multilabel/adapted,"simulated, same speakers and time",60,6,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",60,8,best match,36.718,32.029,41.947
+multilabel/adapted,"simulated, same speakers and time",60,8,only target left,7.331,1.843,13.751
+multilabel/adapted,"simulated, same speakers and time",60,8,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,1,best match,25.473,25.0,26.407
+multilabel/adapted,"simulated, same speakers and time",300,1,only target left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,1,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,2,best match,25.541,25.0,26.516
+multilabel/adapted,"simulated, same speakers and time",300,2,only target left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,2,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,3,best match,25.587,25.0,26.595
+multilabel/adapted,"simulated, same speakers and time",300,3,only target left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,3,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,4,best match,25.63,25.0,26.664
+multilabel/adapted,"simulated, same speakers and time",300,4,only target left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,4,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,6,best match,25.7,25.0,26.737
+multilabel/adapted,"simulated, same speakers and time",300,6,only target left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,6,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,8,best match,25.742,25.0,26.833
+multilabel/adapted,"simulated, same speakers and time",300,8,only target left,0.0,0.0,0.0
+multilabel/adapted,"simulated, same speakers and time",300,8,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",1,1,best match,25.608,24.647,26.924
+multilabel/adapted,"second recording, clock rotated",1,1,only target left,15.871,14.484,17.403
+multilabel/adapted,"second recording, clock rotated",1,1,only a wrong person left,45.984,43.0,49.258
+multilabel/adapted,"second recording, clock rotated",1,2,best match,25.721,24.787,26.885
+multilabel/adapted,"second recording, clock rotated",1,2,only target left,11.056,9.867,12.144
+multilabel/adapted,"second recording, clock rotated",1,2,only a wrong person left,31.452,28.457,34.191
+multilabel/adapted,"second recording, clock rotated",1,3,best match,25.693,24.851,26.719
+multilabel/adapted,"second recording, clock rotated",1,3,only target left,5.952,5.04,6.887
+multilabel/adapted,"second recording, clock rotated",1,3,only a wrong person left,18.355,15.484,21.197
+multilabel/adapted,"second recording, clock rotated",1,4,best match,25.728,24.755,26.849
+multilabel/adapted,"second recording, clock rotated",1,4,only target left,3.629,2.83,4.451
+multilabel/adapted,"second recording, clock rotated",1,4,only a wrong person left,11.113,8.596,13.781
+multilabel/adapted,"second recording, clock rotated",1,6,best match,26.087,25.077,27.299
+multilabel/adapted,"second recording, clock rotated",1,6,only target left,1.419,0.975,1.934
+multilabel/adapted,"second recording, clock rotated",1,6,only a wrong person left,4.952,3.089,7.016
+multilabel/adapted,"second recording, clock rotated",1,8,best match,26.23,25.227,27.447
+multilabel/adapted,"second recording, clock rotated",1,8,only target left,0.718,0.403,1.089
+multilabel/adapted,"second recording, clock rotated",1,8,only a wrong person left,2.863,1.429,4.517
+multilabel/adapted,"second recording, clock rotated",10,1,best match,25.923,25.133,27.058
+multilabel/adapted,"second recording, clock rotated",10,1,only target left,4.782,3.484,6.119
+multilabel/adapted,"second recording, clock rotated",10,1,only a wrong person left,12.871,9.254,16.895
+multilabel/adapted,"second recording, clock rotated",10,2,best match,26.226,25.388,27.36
+multilabel/adapted,"second recording, clock rotated",10,2,only target left,9.065,7.371,10.833
+multilabel/adapted,"second recording, clock rotated",10,2,only a wrong person left,24.177,20.174,28.393
+multilabel/adapted,"second recording, clock rotated",10,3,best match,26.538,25.722,27.595
+multilabel/adapted,"second recording, clock rotated",10,3,only target left,10.952,9.608,12.341
+multilabel/adapted,"second recording, clock rotated",10,3,only a wrong person left,29.516,26.257,32.985
+multilabel/adapted,"second recording, clock rotated",10,4,best match,26.832,25.842,28.067
+multilabel/adapted,"second recording, clock rotated",10,4,only target left,11.073,9.811,12.405
+multilabel/adapted,"second recording, clock rotated",10,4,only a wrong person left,30.685,27.274,33.93
+multilabel/adapted,"second recording, clock rotated",10,6,best match,27.12,26.173,28.254
+multilabel/adapted,"second recording, clock rotated",10,6,only target left,10.065,8.549,11.462
+multilabel/adapted,"second recording, clock rotated",10,6,only a wrong person left,28.355,23.656,32.278
+multilabel/adapted,"second recording, clock rotated",10,8,best match,27.33,26.308,28.432
+multilabel/adapted,"second recording, clock rotated",10,8,only target left,8.548,6.983,10.119
+multilabel/adapted,"second recording, clock rotated",10,8,only a wrong person left,25.403,20.41,29.928
+multilabel/adapted,"second recording, clock rotated",60,1,best match,25.536,24.911,26.554
+multilabel/adapted,"second recording, clock rotated",60,1,only target left,0.516,0.023,1.238
+multilabel/adapted,"second recording, clock rotated",60,1,only a wrong person left,1.613,0.202,3.434
+multilabel/adapted,"second recording, clock rotated",60,2,best match,25.798,25.041,26.871
+multilabel/adapted,"second recording, clock rotated",60,2,only target left,0.919,0.133,2.017
+multilabel/adapted,"second recording, clock rotated",60,2,only a wrong person left,2.653,0.562,5.386
+multilabel/adapted,"second recording, clock rotated",60,3,best match,26.122,25.343,27.19
+multilabel/adapted,"second recording, clock rotated",60,3,only target left,1.347,0.317,2.669
+multilabel/adapted,"second recording, clock rotated",60,3,only a wrong person left,3.476,0.889,6.785
+multilabel/adapted,"second recording, clock rotated",60,4,best match,26.409,25.491,27.614
+multilabel/adapted,"second recording, clock rotated",60,4,only target left,1.597,0.426,3.077
+multilabel/adapted,"second recording, clock rotated",60,4,only a wrong person left,3.903,1.129,7.291
+multilabel/adapted,"second recording, clock rotated",60,6,best match,26.614,25.663,27.829
+multilabel/adapted,"second recording, clock rotated",60,6,only target left,2.129,0.714,3.833
+multilabel/adapted,"second recording, clock rotated",60,6,only a wrong person left,4.935,1.606,8.936
+multilabel/adapted,"second recording, clock rotated",60,8,best match,26.709,25.725,27.894
+multilabel/adapted,"second recording, clock rotated",60,8,only target left,2.282,0.726,4.195
+multilabel/adapted,"second recording, clock rotated",60,8,only a wrong person left,5.645,1.9,10.25
+multilabel/adapted,"second recording, clock rotated",300,1,best match,25.503,25.0,26.438
+multilabel/adapted,"second recording, clock rotated",300,1,only target left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,1,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,2,best match,25.557,25.0,26.538
+multilabel/adapted,"second recording, clock rotated",300,2,only target left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,2,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,3,best match,25.6,25.0,26.619
+multilabel/adapted,"second recording, clock rotated",300,3,only target left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,3,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,4,best match,25.638,25.0,26.684
+multilabel/adapted,"second recording, clock rotated",300,4,only target left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,4,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,6,best match,25.663,25.0,26.698
+multilabel/adapted,"second recording, clock rotated",300,6,only target left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,6,only a wrong person left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,8,best match,25.685,25.0,26.704
+multilabel/adapted,"second recording, clock rotated",300,8,only target left,0.0,0.0,0.0
+multilabel/adapted,"second recording, clock rotated",300,8,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,1,1,best match,72.871,68.737,76.789
+legacy/pretrained,second recording,1,1,only target left,56.246,50.646,61.644
+legacy/pretrained,second recording,1,1,only a wrong person left,2.754,1.905,3.815
+legacy/pretrained,second recording,1,2,best match,85.344,80.625,89.427
+legacy/pretrained,second recording,1,2,only target left,77.415,71.579,82.82
+legacy/pretrained,second recording,1,2,only a wrong person left,3.907,2.217,6.009
+legacy/pretrained,second recording,1,3,best match,90.499,85.972,94.288
+legacy/pretrained,second recording,1,3,only target left,79.161,73.164,84.443
+legacy/pretrained,second recording,1,3,only a wrong person left,2.466,1.009,4.395
+legacy/pretrained,second recording,1,4,best match,92.996,88.804,96.467
+legacy/pretrained,second recording,1,4,only target left,76.966,70.752,82.566
+legacy/pretrained,second recording,1,4,only a wrong person left,1.475,0.426,2.96
+legacy/pretrained,second recording,1,6,best match,95.243,91.484,98.286
+legacy/pretrained,second recording,1,6,only target left,69.924,63.031,76.355
+legacy/pretrained,second recording,1,6,only a wrong person left,0.661,0.102,1.607
+legacy/pretrained,second recording,1,8,best match,96.124,92.61,98.896
+legacy/pretrained,second recording,1,8,only target left,63.746,56.561,70.553
+legacy/pretrained,second recording,1,8,only a wrong person left,0.305,0.0,0.883
+legacy/pretrained,second recording,10,1,best match,44.209,41.433,47.366
+legacy/pretrained,second recording,10,1,only target left,12.729,9.41,16.842
+legacy/pretrained,second recording,10,1,only a wrong person left,0.127,0.0,0.316
+legacy/pretrained,second recording,10,2,best match,57.46,53.187,62.029
+legacy/pretrained,second recording,10,2,only target left,29.28,23.474,35.806
+legacy/pretrained,second recording,10,2,only a wrong person left,0.788,0.39,1.255
+legacy/pretrained,second recording,10,3,best match,65.984,61.036,71.181
+legacy/pretrained,second recording,10,3,only target left,42.093,35.234,49.576
+legacy/pretrained,second recording,10,3,only a wrong person left,1.542,0.672,2.682
+legacy/pretrained,second recording,10,4,best match,71.995,66.728,77.382
+legacy/pretrained,second recording,10,4,only target left,51.831,44.531,59.742
+legacy/pretrained,second recording,10,4,only a wrong person left,2.127,0.845,3.816
+legacy/pretrained,second recording,10,6,best match,78.94,73.0,84.871
+legacy/pretrained,second recording,10,6,only target left,63.475,55.027,72.213
+legacy/pretrained,second recording,10,6,only a wrong person left,3.017,1.042,5.743
+legacy/pretrained,second recording,10,8,best match,82.378,76.101,88.237
+legacy/pretrained,second recording,10,8,only target left,68.924,60.138,77.589
+legacy/pretrained,second recording,10,8,only a wrong person left,3.483,1.033,7.123
+legacy/pretrained,second recording,60,1,best match,28.343,26.819,30.099
+legacy/pretrained,second recording,60,1,only target left,1.356,0.024,3.336
+legacy/pretrained,second recording,60,1,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,60,2,best match,30.355,28.044,33.15
+legacy/pretrained,second recording,60,2,only target left,2.475,0.328,5.765
+legacy/pretrained,second recording,60,2,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,60,3,best match,31.898,28.953,35.42
+legacy/pretrained,second recording,60,3,only target left,3.5,0.69,7.681
+legacy/pretrained,second recording,60,3,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,60,4,best match,33.179,29.746,37.402
+legacy/pretrained,second recording,60,4,only target left,4.492,1.092,9.411
+legacy/pretrained,second recording,60,4,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,60,6,best match,34.951,30.843,40.038
+legacy/pretrained,second recording,60,6,only target left,6.051,1.7,12.073
+legacy/pretrained,second recording,60,6,only a wrong person left,0.017,0.0,0.055
+legacy/pretrained,second recording,60,8,best match,36.164,31.497,42.117
+legacy/pretrained,second recording,60,8,only target left,7.288,2.188,14.459
+legacy/pretrained,second recording,60,8,only a wrong person left,0.042,0.0,0.136
+legacy/pretrained,second recording,300,1,best match,25.454,25.0,26.355
+legacy/pretrained,second recording,300,1,only target left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,1,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,2,best match,25.496,25.0,26.392
+legacy/pretrained,second recording,300,2,only target left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,2,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,3,best match,25.517,25.0,26.413
+legacy/pretrained,second recording,300,3,only target left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,3,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,4,best match,25.537,25.0,26.442
+legacy/pretrained,second recording,300,4,only target left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,4,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,6,best match,25.575,25.0,26.499
+legacy/pretrained,second recording,300,6,only target left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,6,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,8,best match,25.617,25.0,26.544
+legacy/pretrained,second recording,300,8,only target left,0.0,0.0,0.0
+legacy/pretrained,second recording,300,8,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",1,1,best match,74.251,71.033,77.702
+legacy/pretrained,"simulated, same speakers and time",1,1,only target left,54.008,48.6,59.728
+legacy/pretrained,"simulated, same speakers and time",1,1,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",1,2,best match,91.365,89.164,93.577
+legacy/pretrained,"simulated, same speakers and time",1,2,only target left,83.5,79.351,87.647
+legacy/pretrained,"simulated, same speakers and time",1,2,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",1,3,best match,96.671,95.253,97.982
+legacy/pretrained,"simulated, same speakers and time",1,3,only target left,93.449,90.686,96.017
+legacy/pretrained,"simulated, same speakers and time",1,3,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",1,4,best match,98.468,97.563,99.269
+legacy/pretrained,"simulated, same speakers and time",1,4,only target left,96.958,95.163,98.544
+legacy/pretrained,"simulated, same speakers and time",1,4,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",1,6,best match,99.562,99.141,99.879
+legacy/pretrained,"simulated, same speakers and time",1,6,only target left,99.127,98.287,99.758
+legacy/pretrained,"simulated, same speakers and time",1,6,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",1,8,best match,99.839,99.612,99.984
+legacy/pretrained,"simulated, same speakers and time",1,8,only target left,99.678,99.224,99.967
+legacy/pretrained,"simulated, same speakers and time",1,8,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",10,1,best match,44.634,41.972,47.78
+legacy/pretrained,"simulated, same speakers and time",10,1,only target left,12.644,9.383,16.655
+legacy/pretrained,"simulated, same speakers and time",10,1,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",10,2,best match,58.468,54.569,62.899
+legacy/pretrained,"simulated, same speakers and time",10,2,only target left,28.856,22.894,35.618
+legacy/pretrained,"simulated, same speakers and time",10,2,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",10,3,best match,67.949,63.862,72.544
+legacy/pretrained,"simulated, same speakers and time",10,3,only target left,42.508,35.666,50.079
+legacy/pretrained,"simulated, same speakers and time",10,3,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",10,4,best match,74.355,70.137,79.052
+legacy/pretrained,"simulated, same speakers and time",10,4,only target left,52.873,45.397,60.992
+legacy/pretrained,"simulated, same speakers and time",10,4,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",10,6,best match,82.532,78.574,86.774
+legacy/pretrained,"simulated, same speakers and time",10,6,only target left,67.008,59.603,74.678
+legacy/pretrained,"simulated, same speakers and time",10,6,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",10,8,best match,87.007,83.292,90.823
+legacy/pretrained,"simulated, same speakers and time",10,8,only target left,75.034,67.831,82.23
+legacy/pretrained,"simulated, same speakers and time",10,8,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",60,1,best match,28.293,26.859,29.936
+legacy/pretrained,"simulated, same speakers and time",60,1,only target left,1.144,0.024,2.839
+legacy/pretrained,"simulated, same speakers and time",60,1,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",60,2,best match,30.482,28.212,33.14
+legacy/pretrained,"simulated, same speakers and time",60,2,only target left,2.305,0.322,5.286
+legacy/pretrained,"simulated, same speakers and time",60,2,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",60,3,best match,32.21,29.183,35.621
+legacy/pretrained,"simulated, same speakers and time",60,3,only target left,3.364,0.633,7.351
+legacy/pretrained,"simulated, same speakers and time",60,3,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",60,4,best match,33.617,30.067,37.793
+legacy/pretrained,"simulated, same speakers and time",60,4,only target left,4.432,1.042,9.193
+legacy/pretrained,"simulated, same speakers and time",60,4,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",60,6,best match,35.68,31.422,40.83
+legacy/pretrained,"simulated, same speakers and time",60,6,only target left,6.195,1.82,12.319
+legacy/pretrained,"simulated, same speakers and time",60,6,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",60,8,best match,37.072,32.178,42.914
+legacy/pretrained,"simulated, same speakers and time",60,8,only target left,7.542,2.298,14.837
+legacy/pretrained,"simulated, same speakers and time",60,8,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,1,best match,25.477,25.0,26.38
+legacy/pretrained,"simulated, same speakers and time",300,1,only target left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,1,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,2,best match,25.516,25.0,26.413
+legacy/pretrained,"simulated, same speakers and time",300,2,only target left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,2,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,3,best match,25.547,25.0,26.469
+legacy/pretrained,"simulated, same speakers and time",300,3,only target left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,3,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,4,best match,25.573,25.0,26.497
+legacy/pretrained,"simulated, same speakers and time",300,4,only target left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,4,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,6,best match,25.632,25.0,26.594
+legacy/pretrained,"simulated, same speakers and time",300,6,only target left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,6,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,8,best match,25.667,25.0,26.647
+legacy/pretrained,"simulated, same speakers and time",300,8,only target left,0.0,0.0,0.0
+legacy/pretrained,"simulated, same speakers and time",300,8,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",1,1,best match,26.294,25.124,27.716
+legacy/pretrained,"second recording, clock rotated",1,1,only target left,16.246,14.811,17.898
+legacy/pretrained,"second recording, clock rotated",1,1,only a wrong person left,44.924,41.684,48.309
+legacy/pretrained,"second recording, clock rotated",1,2,best match,26.518,25.239,28.046
+legacy/pretrained,"second recording, clock rotated",1,2,only target left,11.356,10.0,12.679
+legacy/pretrained,"second recording, clock rotated",1,2,only a wrong person left,31.229,28.053,34.275
+legacy/pretrained,"second recording, clock rotated",1,3,best match,26.833,25.469,28.549
+legacy/pretrained,"second recording, clock rotated",1,3,only target left,6.246,5.246,7.178
+legacy/pretrained,"second recording, clock rotated",1,3,only a wrong person left,17.831,14.7,21.328
+legacy/pretrained,"second recording, clock rotated",1,4,best match,27.029,25.613,28.853
+legacy/pretrained,"second recording, clock rotated",1,4,only target left,3.449,2.658,4.259
+legacy/pretrained,"second recording, clock rotated",1,4,only a wrong person left,10.712,7.938,13.983
+legacy/pretrained,"second recording, clock rotated",1,6,best match,27.08,25.468,29.08
+legacy/pretrained,"second recording, clock rotated",1,6,only target left,1.339,0.976,1.78
+legacy/pretrained,"second recording, clock rotated",1,6,only a wrong person left,4.712,2.569,7.383
+legacy/pretrained,"second recording, clock rotated",1,8,best match,27.461,25.756,29.622
+legacy/pretrained,"second recording, clock rotated",1,8,only target left,0.695,0.432,1.0
+legacy/pretrained,"second recording, clock rotated",1,8,only a wrong person left,2.72,1.008,4.993
+legacy/pretrained,"second recording, clock rotated",10,1,best match,26.217,25.189,27.476
+legacy/pretrained,"second recording, clock rotated",10,1,only target left,4.695,3.254,6.392
+legacy/pretrained,"second recording, clock rotated",10,1,only a wrong person left,13.195,9.542,17.468
+legacy/pretrained,"second recording, clock rotated",10,2,best match,26.759,25.476,28.328
+legacy/pretrained,"second recording, clock rotated",10,2,only target left,9.093,7.475,10.864
+legacy/pretrained,"second recording, clock rotated",10,2,only a wrong person left,25.051,21.031,29.602
+legacy/pretrained,"second recording, clock rotated",10,3,best match,27.003,25.481,28.907
+legacy/pretrained,"second recording, clock rotated",10,3,only target left,11.203,9.816,12.688
+legacy/pretrained,"second recording, clock rotated",10,3,only a wrong person left,30.0,26.692,33.595
+legacy/pretrained,"second recording, clock rotated",10,4,best match,27.347,25.706,29.417
+legacy/pretrained,"second recording, clock rotated",10,4,only target left,11.627,10.266,13.026
+legacy/pretrained,"second recording, clock rotated",10,4,only a wrong person left,31.085,27.766,34.271
+legacy/pretrained,"second recording, clock rotated",10,6,best match,27.662,25.97,29.786
+legacy/pretrained,"second recording, clock rotated",10,6,only target left,10.39,8.661,12.073
+legacy/pretrained,"second recording, clock rotated",10,6,only a wrong person left,28.678,23.998,33.026
+legacy/pretrained,"second recording, clock rotated",10,8,best match,28.292,26.505,30.461
+legacy/pretrained,"second recording, clock rotated",10,8,only target left,8.847,7.035,10.537
+legacy/pretrained,"second recording, clock rotated",10,8,only a wrong person left,24.5,19.282,29.391
+legacy/pretrained,"second recording, clock rotated",60,1,best match,25.704,24.896,26.745
+legacy/pretrained,"second recording, clock rotated",60,1,only target left,0.415,0.048,0.972
+legacy/pretrained,"second recording, clock rotated",60,1,only a wrong person left,1.475,0.27,3.2
+legacy/pretrained,"second recording, clock rotated",60,2,best match,25.962,24.997,27.209
+legacy/pretrained,"second recording, clock rotated",60,2,only target left,0.814,0.211,1.695
+legacy/pretrained,"second recording, clock rotated",60,2,only a wrong person left,2.458,0.658,5.098
+legacy/pretrained,"second recording, clock rotated",60,3,best match,26.338,25.294,27.775
+legacy/pretrained,"second recording, clock rotated",60,3,only target left,1.28,0.392,2.543
+legacy/pretrained,"second recording, clock rotated",60,3,only a wrong person left,3.322,1.077,6.468
+legacy/pretrained,"second recording, clock rotated",60,4,best match,26.472,25.368,28.011
+legacy/pretrained,"second recording, clock rotated",60,4,only target left,1.483,0.483,2.888
+legacy/pretrained,"second recording, clock rotated",60,4,only a wrong person left,3.907,1.333,7.559
+legacy/pretrained,"second recording, clock rotated",60,6,best match,26.718,25.597,28.282
+legacy/pretrained,"second recording, clock rotated",60,6,only target left,2.051,0.721,3.864
+legacy/pretrained,"second recording, clock rotated",60,6,only a wrong person left,4.864,1.608,9.313
+legacy/pretrained,"second recording, clock rotated",60,8,best match,27.041,25.758,28.756
+legacy/pretrained,"second recording, clock rotated",60,8,only target left,2.458,0.932,4.526
+legacy/pretrained,"second recording, clock rotated",60,8,only a wrong person left,5.551,1.789,10.611
+legacy/pretrained,"second recording, clock rotated",300,1,best match,25.521,25.0,26.433
+legacy/pretrained,"second recording, clock rotated",300,1,only target left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,1,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,2,best match,25.605,25.0,26.528
+legacy/pretrained,"second recording, clock rotated",300,2,only target left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,2,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,3,best match,25.657,25.0,26.585
+legacy/pretrained,"second recording, clock rotated",300,3,only target left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,3,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,4,best match,25.701,25.0,26.679
+legacy/pretrained,"second recording, clock rotated",300,4,only target left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,4,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,6,best match,25.77,25.0,26.747
+legacy/pretrained,"second recording, clock rotated",300,6,only target left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,6,only a wrong person left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,8,best match,25.813,25.0,26.79
+legacy/pretrained,"second recording, clock rotated",300,8,only target left,0.0,0.0,0.0
+legacy/pretrained,"second recording, clock rotated",300,8,only a wrong person left,0.0,0.0,0.0

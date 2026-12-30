@@ -1,0 +1,6 @@
+system,system_speakers,matched,included,speech_unmatched_s,speech_s,participants,chance_pct,moments_in_target_speech_pct
+powerset/pretrained,88,61,61,1124.928,14740.534,63,25.41,86.601
+powerset/adapted,93,62,61,1023.187,14728.632,63,25.41,87.671
+multilabel/pretrained,77,62,62,422.307,13670.973,63,25.403,87.402
+multilabel/adapted,85,62,62,889.833,14209.362,63,25.403,86.512
+legacy/pretrained,82,61,59,681.126,13669.438,63,25.424,86.677
