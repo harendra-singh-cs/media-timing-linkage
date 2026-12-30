@@ -16,6 +16,7 @@ get https://github.com/FrenchKrab/IS2023-powerset-diarization 6e87578f24891d5b61
 mkdir -p results figures
 python3 src/study1_simulated_source.py data/ami results
 python3 src/study2_second_recording.py data/ami data/powerset results
+python3 src/study3_sparse_speakers.py data/ami results
 python3 src/make_results_md.py results RESULTS.md
 python3 src/make_figures.py results figures
 python3 src/check_article_numbers.py results

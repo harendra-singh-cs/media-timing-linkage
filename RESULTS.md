@@ -153,3 +153,46 @@ The 16 meetings were held by four groups of people.
 |---|---|---|---|---|
 | best match | 99.5 (99.4 to 99.6) | 83.8 (82.1 to 85.5) | 45.5 (43.6 to 47.8) | 27.4 (26.9 to 27.9) |
 | only target left | 99.0 (98.8 to 99.2) | 69.6 (66.5 to 72.8) | 15.1 (12.6 to 18.0) | 0.6 (0.2 to 1.1) |
+
+
+## Study 3: people who speak rarely (simulated)
+
+Each participant of the 170 meetings keeps only a number of speaking turns chosen at random; the observer's moments are drawn from the target's kept speech. Primary outcome: best match at 5 minutes with one known moment.
+
+### Best match, one known moment
+
+| Turns kept by each participant | 1 second | 10 seconds | 1 minute | 5 minutes |
+|---|---|---|---|---|
+| 1 | 99.4 (99.3 to 99.4) | 98.3 (98.2 to 98.5) | 93.7 (93.2 to 94.2) | 76.7 (75.3 to 77.9) |
+| 2 | 98.9 (98.8 to 99.0) | 96.9 (96.6 to 97.2) | 88.5 (87.6 to 89.2) | 63.3 (61.8 to 64.8) |
+| 3 | 98.5 (98.4 to 98.6) | 95.5 (95.1 to 95.8) | 83.7 (82.7 to 84.7) | 54.6 (53.2 to 56.0) |
+| 5 | 97.9 (97.7 to 98.0) | 93.1 (92.6 to 93.6) | 76.3 (75.1 to 77.5) | 44.2 (43.0 to 45.4) |
+| 10 | 96.2 (95.9 to 96.5) | 87.9 (87.1 to 88.7) | 63.6 (62.2 to 65.0) | 33.7 (32.9 to 34.5) |
+| 20 | 93.4 (92.9 to 93.8) | 79.9 (78.8 to 81.0) | 50.1 (48.8 to 51.4) | 28.2 (27.8 to 28.7) |
+| all | 78.0 (76.9 to 79.2) | 51.1 (49.6 to 52.7) | 32.5 (31.6 to 33.5) | 25.7 (25.4 to 25.9) |
+
+### Best match, four known moments
+
+| Turns kept by each participant | 1 second | 10 seconds | 1 minute | 5 minutes |
+|---|---|---|---|---|
+| 1 | 99.5 (99.5 to 99.6) | 98.6 (98.5 to 98.8) | 94.0 (93.5 to 94.4) | 76.9 (75.5 to 78.2) |
+| 2 | 99.8 (99.7 to 99.8) | 99.1 (99.0 to 99.1) | 94.4 (93.9 to 94.9) | 74.9 (73.4 to 76.4) |
+| 3 | 99.9 (99.8 to 99.9) | 99.2 (99.2 to 99.3) | 94.2 (93.6 to 94.7) | 70.7 (68.9 to 72.4) |
+| 5 | 99.9 (99.9 to 99.9) | 99.4 (99.3 to 99.5) | 93.6 (92.7 to 94.4) | 62.1 (60.1 to 64.0) |
+| 10 | 100.0 (100.0 to 100.0) | 99.5 (99.3 to 99.7) | 90.5 (89.1 to 91.7) | 46.5 (44.7 to 48.3) |
+| 20 | 100.0 (99.9 to 100.0) | 99.0 (98.5 to 99.4) | 81.6 (79.7 to 83.5) | 33.6 (32.5 to 34.8) |
+| all | 99.3 (99.2 to 99.4) | 83.0 (81.3 to 84.8) | 45.1 (43.1 to 47.3) | 26.6 (26.2 to 27.0) |
+
+### Participants who speak in the observed 5-minute window, % of trials
+
+With one known moment the match is right in 1/m of the trials in which m participants speak in the window.
+
+| Turns kept | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| 1 | 57.1 | 32.5 | 8.6 | 1.9 | 0.0 |
+| 2 | 36.1 | 38.7 | 19.3 | 5.9 | 0.0 |
+| 3 | 24.0 | 37.3 | 27.3 | 11.4 | 0.0 |
+| 5 | 12.1 | 29.0 | 34.6 | 24.2 | 0.0 |
+| 10 | 3.3 | 14.1 | 31.8 | 50.6 | 0.2 |
+| 20 | 0.7 | 4.5 | 19.0 | 75.2 | 0.6 |
+| all | 0.0 | 0.4 | 7.7 | 90.4 | 1.5 |
